@@ -3,6 +3,7 @@ window.SITES_DATA = {
     "courses": [
         { "id": "cert3-in-it", "label": "Cert 3 in IT", "fullname": "Certificate III in Information Technology" },
         { "id": "diploma-of-it", "label": "Diploma of IT", "fullname": "Diploma of Information Technology" },
+        { "id": "civ-data-foundations", "label": "CIV in Data Foundations", "fullname": "Certificate IV in Data Foundations" },
         { "id": "short-courses", "label": "Short Courses", "fullname": "Kangan Short Courses" },
         { "id": "workplace", "label": "workplace", "fullname": "Workplace Courses" }
 
@@ -106,6 +107,13 @@ window.SITES_DATA = {
             "title": "MS Teams Basics",
             "description": "Introduction to MS Teams",
             "courses": ["workplace"]
+        },
+        {
+            "href": "/data-python-bootcamp",
+            "img": "./_assets/sites/program-iot-devices.png",
+            "title": "Python Bootcamp",
+            "description": "Python Bootcamp for Data Foundations",
+            "courses": ["civ-data-foundations"]
         }
 
     ]
