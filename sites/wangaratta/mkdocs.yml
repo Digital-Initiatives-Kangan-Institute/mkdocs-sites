@@ -12,8 +12,9 @@ nav:
   # Add additional navigation below this point:
   - Menu:
     - Resources:
-      - Sharepoint: pages/resources/sharepoint.md
-      - Browser Profiles: pages/resources/browser-profiles.md
+      - Learning Guides: pages/resources/learning-guides.md
+      # - Sharepoint: pages/resources/sharepoint.md
+      # - Browser Profiles: pages/resources/browser-profiles.md
 # Do not touch anything below this line unless you know what you are doing.
 theme:
   palette:
