@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 250" width="820" height="250" role="img" aria-label="Input, processing and output with micro:bit examples">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#546e7a"/>
+    </marker>
+  </defs>
+  <rect width="820" height="250" rx="14" fill="#ffffff"/>
+  <g font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+    <!-- Input -->
+    <rect x="20" y="20" width="220" height="210" rx="12" fill="#ede7f6" stroke="#7e56c2" stroke-width="2"/>
+    <rect x="20" y="20" width="220" height="44" rx="12" fill="#7e56c2"/>
+    <rect x="20" y="50" width="220" height="14" fill="#7e56c2"/>
+    <text x="130" y="49" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">INPUT</text>
+    <text x="40" y="94" font-size="14" fill="#4527a0">• Button A pressed</text>
+    <text x="40" y="120" font-size="14" fill="#4527a0">• Temperature sensor</text>
+    <text x="40" y="146" font-size="14" fill="#4527a0">• Light level</text>
+    <text x="130" y="206" font-size="13" font-family="Consolas, Menlo, monospace" font-weight="700" fill="#7e56c2" text-anchor="middle">GET  INPUT  READ</text>
+
+    <!-- Processing -->
+    <rect x="300" y="20" width="220" height="210" rx="12" fill="#e3f2fd" stroke="#1e88e5" stroke-width="2"/>
+    <rect x="300" y="20" width="220" height="44" rx="12" fill="#1e88e5"/>
+    <rect x="300" y="50" width="220" height="14" fill="#1e88e5"/>
+    <text x="410" y="49" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">PROCESSING</text>
+    <text x="320" y="94" font-size="14" fill="#0d47a1">• Is temp above 25?</text>
+    <text x="320" y="120" font-size="14" fill="#0d47a1">• Add 1 to the count</text>
+    <text x="320" y="146" font-size="14" fill="#0d47a1">• Pick a random number</text>
+    <text x="410" y="206" font-size="13" font-family="Consolas, Menlo, monospace" font-weight="700" fill="#1e88e5" text-anchor="middle">SET  IF  CALCULATE</text>
+
+    <!-- Output -->
+    <rect x="580" y="20" width="220" height="210" rx="12" fill="#ede7f6" stroke="#7e56c2" stroke-width="2"/>
+    <rect x="580" y="20" width="220" height="44" rx="12" fill="#7e56c2"/>
+    <rect x="580" y="50" width="220" height="14" fill="#7e56c2"/>
+    <text x="690" y="49" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">OUTPUT</text>
+    <text x="600" y="94" font-size="14" fill="#4527a0">• LED display</text>
+    <text x="600" y="120" font-size="14" fill="#4527a0">• Sound or music</text>
+    <text x="600" y="146" font-size="14" fill="#4527a0">• Serial console</text>
+    <text x="690" y="206" font-size="13" font-family="Consolas, Menlo, monospace" font-weight="700" fill="#7e56c2" text-anchor="middle">DISPLAY  PRINT  WRITE</text>
+
+    <line x1="244" y1="125" x2="296" y2="125" stroke="#546e7a" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <line x1="524" y1="125" x2="576" y2="125" stroke="#546e7a" stroke-width="2.5" marker-end="url(#arrow)"/>
+  </g>
+</svg>

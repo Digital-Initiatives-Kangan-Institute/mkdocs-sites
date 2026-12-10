@@ -33,6 +33,11 @@ watch:
 extra:
   generator: false
 
+# Adds the `pseudocode` code-block language (see shared/hooks/pseudocode_lexer.py).
+# Relative to each site's mkdocs.yml, like custom_dir above.
+hooks:
+  - ../../shared/hooks/pseudocode_lexer.py
+
 markdown_extensions:
   - pymdownx.highlight:
       linenums: true
