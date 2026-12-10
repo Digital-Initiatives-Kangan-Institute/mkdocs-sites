@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 260" width="820" height="260" role="img" aria-label="A function as a machine: parameters go in, the function body runs, and a return value comes out">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#546e7a"/>
+    </marker>
+  </defs>
+  <rect width="820" height="260" rx="14" fill="#ffffff"/>
+  <g font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <!-- Parameters -->
+    <text x="105" y="36" font-size="13" font-weight="700" fill="#e65100">Parameters (inputs)</text>
+    <rect x="30" y="50" width="150" height="50" rx="10" fill="#fff3e0" stroke="#fb8c00" stroke-width="2"/>
+    <text x="105" y="81" font-size="17" font-weight="700" font-family="Consolas, Menlo, monospace" fill="#e65100">a = 5</text>
+    <rect x="30" y="130" width="150" height="50" rx="10" fill="#fff3e0" stroke="#fb8c00" stroke-width="2"/>
+    <text x="105" y="161" font-size="17" font-weight="700" font-family="Consolas, Menlo, monospace" fill="#e65100">b = 13</text>
+    <line x1="184" y1="75" x2="256" y2="98" stroke="#546e7a" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <line x1="184" y1="155" x2="256" y2="132" stroke="#546e7a" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+    <!-- Function body -->
+    <rect x="260" y="40" width="260" height="150" rx="12" fill="#e3f2fd" stroke="#1e88e5" stroke-width="2"/>
+    <rect x="260" y="40" width="260" height="40" rx="12" fill="#1e88e5"/>
+    <rect x="260" y="66" width="260" height="14" fill="#1e88e5"/>
+    <text x="390" y="66" font-size="17" font-weight="700" font-family="Consolas, Menlo, monospace" fill="#ffffff">add_nums(a, b)</text>
+    <text x="390" y="126" font-size="17" font-weight="700" font-family="Consolas, Menlo, monospace" fill="#0d47a1">return a + b</text>
+    <text x="390" y="158" font-size="14" fill="#455a64">5 + 13</text>
+
+    <!-- Return value -->
+    <text x="695" y="60" font-size="13" font-weight="700" fill="#1b5e20">Return value (output)</text>
+    <rect x="600" y="70" width="190" height="50" rx="10" fill="#e8f5e9" stroke="#43a047" stroke-width="2"/>
+    <text x="695" y="104" font-size="24" font-weight="700" fill="#1b5e20">18</text>
+    <line x1="524" y1="95" x2="596" y2="95" stroke="#546e7a" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+    <line x1="695" y1="124" x2="695" y2="148" stroke="#546e7a" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <text x="705" y="141" font-size="12" fill="#546e7a" text-anchor="start">stored in</text>
+    <rect x="600" y="152" width="190" height="50" rx="10" fill="#ede7f6" stroke="#7e56c2" stroke-width="2"/>
+    <text x="695" y="183" font-size="16" font-weight="700" font-family="Consolas, Menlo, monospace" fill="#4527a0">result = 18</text>
+
+    <text x="410" y="240" font-size="15" font-family="Consolas, Menlo, monospace" fill="#37474f">result = add_nums(5, 13)</text>
+  </g>
+</svg>
