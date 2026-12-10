@@ -101,6 +101,13 @@ window.SITES_DATA = {
             "courses": ["diploma-of-it"]
         },
         {
+            "href": "/code-review",
+            "img": "./_assets/sites/program-iot-devices.png",
+            "title": "Code Review",
+            "description": "Introduction code review",
+            "courses": ["diploma-of-it"]
+        },
+        {
             "href": "/msteams",
             "img": "./_assets/sites/program-iot-devices.png",
             "title": "MS Teams Basics",
