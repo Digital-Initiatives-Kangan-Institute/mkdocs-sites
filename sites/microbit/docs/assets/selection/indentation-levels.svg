@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" role="img" aria-label="Two versions of the same program; indentation decides which lines belong to the while loop and which belong to the if statement">
+  <rect width="820" height="300" rx="14" fill="#ffffff"/>
+  <g font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+    <rect x="20" y="20" width="380" height="230" rx="12" fill="#fafafa" stroke="#cfd8dc" stroke-width="2"/>
+    <text x="210" y="50" font-size="15" font-weight="700" fill="#37474f" text-anchor="middle">Version 1: beeps only when A is pressed</text>
+    <rect x="70" y="96" width="316" height="130" rx="6" fill="#fff3e0" stroke="#fb8c00" stroke-width="1.5"/>
+    <rect x="104" y="122" width="272" height="104" rx="6" fill="#ede7f6" stroke="#7e56c2" stroke-width="1.5"/>
+    <text x="44.0" y="88" font-size="14" font-family="Consolas, Menlo, monospace" fill="#263238">while True:</text>
+    <text x="77.6" y="114" font-size="14" font-family="Consolas, Menlo, monospace" fill="#263238">if button_a.is_pressed():</text>
+    <text x="111.2" y="140" font-size="14" font-family="Consolas, Menlo, monospace" fill="#263238">music.pitch(440, 200)</text>
+    <text x="111.2" y="166" font-size="14" font-family="Consolas, Menlo, monospace" fill="#263238">sleep(500)</text>
+    <text x="111.2" y="192" font-size="14" font-family="Consolas, Menlo, monospace" fill="#263238">music.pitch(440, 200)</text>
+    <text x="111.2" y="218" font-size="14" font-family="Consolas, Menlo, monospace" fill="#263238">sleep(500)</text>
+    <rect x="420" y="20" width="380" height="230" rx="12" fill="#fafafa" stroke="#cfd8dc" stroke-width="2"/>
+    <text x="610" y="50" font-size="15" font-weight="700" fill="#37474f" text-anchor="middle">Version 2: beeps every time round</text>
+    <rect x="470" y="96" width="316" height="130" rx="6" fill="#fff3e0" stroke="#fb8c00" stroke-width="1.5"/>
+    <rect x="504" y="122" width="272" height="52" rx="6" fill="#ede7f6" stroke="#7e56c2" stroke-width="1.5"/>
+    <text x="444.0" y="88" font-size="14" font-family="Consolas, Menlo, monospace" fill="#263238">while True:</text>
+    <text x="477.6" y="114" font-size="14" font-family="Consolas, Menlo, monospace" fill="#263238">if button_a.is_pressed():</text>
+    <text x="511.2" y="140" font-size="14" font-family="Consolas, Menlo, monospace" fill="#263238">music.pitch(440, 200)</text>
+    <text x="511.2" y="166" font-size="14" font-family="Consolas, Menlo, monospace" fill="#263238">sleep(500)</text>
+    <text x="477.6" y="192" font-size="14" font-family="Consolas, Menlo, monospace" fill="#263238">music.pitch(440, 200)</text>
+    <text x="477.6" y="218" font-size="14" font-family="Consolas, Menlo, monospace" fill="#263238">sleep(500)</text>
+    <!-- Legend -->
+    <rect x="70" y="268" width="18" height="18" rx="4" fill="#fff3e0" stroke="#fb8c00" stroke-width="1.5"/>
+    <text x="96" y="282" font-size="13" fill="#455a64">Inside the while loop: runs every time round</text>
+    <rect x="440" y="268" width="18" height="18" rx="4" fill="#ede7f6" stroke="#7e56c2" stroke-width="1.5"/>
+    <text x="466" y="282" font-size="13" fill="#455a64">Inside the if: runs only when button A is pressed</text>
+  </g>
+</svg>

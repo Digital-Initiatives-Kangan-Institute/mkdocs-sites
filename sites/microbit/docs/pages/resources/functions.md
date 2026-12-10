@@ -76,6 +76,27 @@ small_dance()
 Here we created two functions of our own *small_dance* and *show_heart*.  
 We can then run these as many times as we like by calling them. This is much easier than writing the same code multiple times.  
 
+Each call **jumps** into the function, runs its code, then **returns** to the next line of the main program:
+
+```mermaid
+flowchart TD
+    subgraph Main program
+        A([Start]):::term --> B[[small_dance]]:::sub
+        B --> C[[show_heart]]:::sub
+        C --> D[[small_dance]]:::sub
+        D --> E([End]):::term
+    end
+    subgraph small_dance function
+        F([small_dance]):::term --> G[/Show happy, wait/]:::io
+        G --> H[/Show sad, wait/]:::io
+        H --> J[/Show happy, wait/]:::io
+        J --> K([Return]):::term
+    end
+    classDef term fill:#e8f5e9,stroke:#43a047,stroke-width:2px,color:#1b5e20
+    classDef io fill:#ede7f6,stroke:#7e56c2,stroke-width:2px,color:#4527a0
+    classDef sub fill:#e0f2f1,stroke:#009688,stroke-width:2px,color:#004d40
+```
+
 **Key Idea**
 
 Functions are often used to gather together code that we want to reuse. This makes our program more efficient and easier to read.
@@ -128,6 +149,10 @@ Parameters let you **reuse the same function with different values**.
 Functions can send a value back using `return`.
 
 This allows us to **store or use the result**.
+
+You can think of a function as a machine: parameters go **in**, the code inside runs, and the return value comes **out**.
+
+![A function as a machine with parameters in and a return value out](../../assets/functions/function-machine.svg)
 
 ***
 
