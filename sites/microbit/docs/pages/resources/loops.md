@@ -1,8 +1,3 @@
-
-Here is the cleaned **Markdown version without emojis**, ready for classroom use:
-
-***
-
 # Loops with Conditions (micro:bit)
 
 Previously, we used loops like `while True:` that run forever.
@@ -39,6 +34,24 @@ display.clear()
   * Increases `count` by 1
 * Stops when `count` reaches 10
 
+```mermaid
+flowchart TD
+    A([Start]):::term --> B[Set count to 0]:::proc
+    B --> C{count < MAX_COUNT?}:::dec
+    C -- Yes --> D[/Show count/]:::io
+    D --> E[Wait 500 ms]:::proc
+    E --> F[Add 1 to count]:::proc
+    F --> C
+    C -- No --> G[/Clear display/]:::io
+    G --> H([End]):::term
+    classDef term fill:#e8f5e9,stroke:#43a047,stroke-width:2px,color:#1b5e20
+    classDef proc fill:#e3f2fd,stroke:#1e88e5,stroke-width:2px,color:#0d47a1
+    classDef io fill:#ede7f6,stroke:#7e56c2,stroke-width:2px,color:#4527a0
+    classDef dec fill:#fff3e0,stroke:#fb8c00,stroke-width:2px,color:#e65100
+```
+
+Unlike `while True:`, this loop has a **No** exit, so the program can carry on and finish.
+
 ***
 
 **Think About It**
@@ -55,6 +68,8 @@ while count <= MAX_COUNT:
 ## Key Parts of a While Loop
 
 To make a loop work correctly:
+
+![The three parts of a while loop](../../assets/loops/while-loop-parts.svg)
 
 1. **Tracking variable**
 
@@ -189,6 +204,8 @@ for count in range(MAX_COUNT):
 * `count` is the loop variable
 * `in` is a required keyword
 * `range(MAX_COUNT)` generates numbers from 0 to `MAX_COUNT - 1`
+
+![range(10) gives the numbers 0 to 9](../../assets/loops/range.svg)
 
 ***
 

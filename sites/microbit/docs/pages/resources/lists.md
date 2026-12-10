@@ -58,6 +58,8 @@ Lists also come with functions to enable this.
 - `insert(index, item)`: Inserts an item at a specific position.
 - `pop(index)`: Removes and returns the item at the given position (default is last item).
 
+![How append, insert, remove and pop change a list](../../assets/lists/list-methods.svg)
+
 For example, the *append()* function can be used to add temperature sensor readings to a list as they are taken.
 
 ```python
@@ -98,6 +100,26 @@ print("Number of reading before temperature reached 25 degrees: " + len(temperat
 ## Lists and loops
 
 Lists and loops often go hand in hand.  We can use loops to iterate through the items in a list.  For example:
+
+```mermaid
+flowchart TD
+    A([Start]):::term --> B[Set temperatures to empty list]:::proc
+    B --> C[/Read temperature/]:::io
+    C --> D{temp < 25?}:::dec
+    D -- Yes --> E[Append temp to list]:::proc
+    E --> F[Wait 1 second]:::proc
+    F --> C
+    D -- No --> G{More items in list?}:::dec
+    G -- Yes --> H[/Print position and reading/]:::io
+    H --> G
+    G -- No --> I([End]):::term
+    classDef term fill:#e8f5e9,stroke:#43a047,stroke-width:2px,color:#1b5e20
+    classDef proc fill:#e3f2fd,stroke:#1e88e5,stroke-width:2px,color:#0d47a1
+    classDef io fill:#ede7f6,stroke:#7e56c2,stroke-width:2px,color:#4527a0
+    classDef dec fill:#fff3e0,stroke:#fb8c00,stroke-width:2px,color:#e65100
+```
+
+The first loop **builds** the list; the second loop **walks through** it one item at a time.
 
 ```python
 from microbit import *

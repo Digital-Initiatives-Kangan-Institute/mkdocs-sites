@@ -11,6 +11,8 @@ Some useful string functions:
 - `s.lower()`: Converts all letters to lowercase.
 - `s.replace(old, new)`: Replaces part of the string.
 
+![The characters of a string and what each string function returns](../../assets/strings/string-methods.svg)
+
 ## len(s)
 
   ```python

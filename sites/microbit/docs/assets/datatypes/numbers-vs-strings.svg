@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 240" width="820" height="240" role="img" aria-label="Adding numbers gives a sum, adding strings joins them, and adding a number to a string causes an error">
+  <rect width="820" height="240" rx="14" fill="#ffffff"/>
+  <g font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+    <rect x="40" y="30" width="90" height="44" rx="10" fill="#e3f2fd" stroke="#1e88e5" stroke-width="2"/>
+    <text x="85" y="59" font-size="19" font-weight="700" font-family="Consolas, Menlo, monospace" fill="#0d47a1" text-anchor="middle">5</text>
+    <text x="152" y="61" font-size="24" font-weight="700" fill="#546e7a" text-anchor="middle">+</text>
+    <rect x="175" y="30" width="90" height="44" rx="10" fill="#e3f2fd" stroke="#1e88e5" stroke-width="2"/>
+    <text x="220" y="59" font-size="19" font-weight="700" font-family="Consolas, Menlo, monospace" fill="#0d47a1" text-anchor="middle">10</text>
+    <text x="287" y="61" font-size="24" font-weight="700" fill="#546e7a" text-anchor="middle">=</text>
+    <rect x="310" y="30" width="110" height="44" rx="10" fill="#e8f5e9" stroke="#43a047" stroke-width="2"/>
+    <text x="365" y="59" font-size="19" font-weight="700" font-family="Consolas, Menlo, monospace" fill="#1b5e20" text-anchor="middle">15</text>
+    <text x="450" y="48" font-size="15" font-weight="700" fill="#0d47a1">Two numbers are added</text>
+    <text x="450" y="68" font-size="13" fill="#455a64">Integer + integer does maths.</text>
+    <rect x="40" y="100" width="90" height="44" rx="10" fill="#ede7f6" stroke="#7e56c2" stroke-width="2"/>
+    <text x="85" y="129" font-size="19" font-weight="700" font-family="Consolas, Menlo, monospace" fill="#4527a0" text-anchor="middle">"5"</text>
+    <text x="152" y="131" font-size="24" font-weight="700" fill="#546e7a" text-anchor="middle">+</text>
+    <rect x="175" y="100" width="90" height="44" rx="10" fill="#ede7f6" stroke="#7e56c2" stroke-width="2"/>
+    <text x="220" y="129" font-size="19" font-weight="700" font-family="Consolas, Menlo, monospace" fill="#4527a0" text-anchor="middle">"10"</text>
+    <text x="287" y="131" font-size="24" font-weight="700" fill="#546e7a" text-anchor="middle">=</text>
+    <rect x="310" y="100" width="110" height="44" rx="10" fill="#e8f5e9" stroke="#43a047" stroke-width="2"/>
+    <text x="365" y="129" font-size="19" font-weight="700" font-family="Consolas, Menlo, monospace" fill="#1b5e20" text-anchor="middle">"510"</text>
+    <text x="450" y="118" font-size="15" font-weight="700" fill="#4527a0">Two strings are joined (concatenation)</text>
+    <text x="450" y="138" font-size="13" fill="#455a64">Quotes make them text, even if they look like numbers.</text>
+    <rect x="40" y="170" width="90" height="44" rx="10" fill="#e3f2fd" stroke="#1e88e5" stroke-width="2"/>
+    <text x="85" y="199" font-size="19" font-weight="700" font-family="Consolas, Menlo, monospace" fill="#0d47a1" text-anchor="middle">5</text>
+    <text x="152" y="201" font-size="24" font-weight="700" fill="#546e7a" text-anchor="middle">+</text>
+    <rect x="175" y="170" width="90" height="44" rx="10" fill="#ede7f6" stroke="#7e56c2" stroke-width="2"/>
+    <text x="220" y="199" font-size="19" font-weight="700" font-family="Consolas, Menlo, monospace" fill="#4527a0" text-anchor="middle">"10"</text>
+    <text x="287" y="201" font-size="24" font-weight="700" fill="#546e7a" text-anchor="middle">=</text>
+    <rect x="310" y="170" width="110" height="44" rx="10" fill="#ffebee" stroke="#e53935" stroke-width="2"/>
+    <text x="365" y="199" font-size="19" font-weight="700" font-family="Consolas, Menlo, monospace" fill="#b71c1c" text-anchor="middle">Error</text>
+    <text x="450" y="188" font-size="15" font-weight="700" fill="#b71c1c">Mixed types cause a TypeError</text>
+    <text x="450" y="208" font-size="13" fill="#455a64">Python can't add a number to text. Convert one of them first.</text>
+  </g>
+</svg>

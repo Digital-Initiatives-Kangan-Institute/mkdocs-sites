@@ -27,6 +27,21 @@ while True:
 
     This indentation is very important in Python as it dictates the structure of the code/program.
 
+```mermaid
+flowchart TD
+    A([Start]):::term --> B{Button A pressed?}:::dec
+    B -- Yes --> C[/Beep/]:::io
+    C --> D[Wait 500 ms]:::proc
+    D --> E[/Beep/]:::io
+    E --> F[Wait 500 ms]:::proc
+    F --> B
+    B -- No --> B
+    classDef term fill:#e8f5e9,stroke:#43a047,stroke-width:2px,color:#1b5e20
+    classDef proc fill:#e3f2fd,stroke:#1e88e5,stroke-width:2px,color:#0d47a1
+    classDef io fill:#ede7f6,stroke:#7e56c2,stroke-width:2px,color:#4527a0
+    classDef dec fill:#fff3e0,stroke:#fb8c00,stroke-width:2px,color:#e65100
+```
+
 ## Selection with Indentation
 
 ```python
@@ -45,6 +60,10 @@ while True:
     With a slight change to the program, we see completely different behaviour from the micro:bit.
 
     In this case the micro:bit will beep all the time because the last two lines (`music.pitch()` and `sleep()`) belong to the `while` loop, not the `if` statement. This means that on every loop / iteration those lines will always run.
+
+The coloured bands show which block each line belongs to. Moving two lines one level to the left moves them out of the `if` and into the `while` loop:
+
+![Indentation decides which block each line belongs to](../../assets/selection/indentation-levels.svg)
 
 ## More Interactions
 
@@ -138,4 +157,26 @@ while True:
 
     sleep(1500)
 
+```
+
+```mermaid
+flowchart TD
+    A([Start]):::term --> B[Pick random num 1 to 4]:::proc
+    B --> C{num == 1?}:::dec
+    C -- Yes --> C1[/Scroll F, play 440 Hz/]:::io
+    C -- No --> D{num == 2?}:::dec
+    D -- Yes --> D1[/Scroll B, play 330 Hz/]:::io
+    D -- No --> E{num == 3?}:::dec
+    E -- Yes --> E1[/Scroll L, play 550 Hz/]:::io
+    E -- No --> F{num == 4?}:::dec
+    F -- Yes --> F1[/Scroll R, play 660 Hz/]:::io
+    C1 --> W[Wait 1.5 seconds]:::proc
+    D1 --> W
+    E1 --> W
+    F1 --> W
+    W --> B
+    classDef term fill:#e8f5e9,stroke:#43a047,stroke-width:2px,color:#1b5e20
+    classDef proc fill:#e3f2fd,stroke:#1e88e5,stroke-width:2px,color:#0d47a1
+    classDef io fill:#ede7f6,stroke:#7e56c2,stroke-width:2px,color:#4527a0
+    classDef dec fill:#fff3e0,stroke:#fb8c00,stroke-width:2px,color:#e65100
 ```
