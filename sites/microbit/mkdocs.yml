@@ -10,6 +10,8 @@ nav:
   - Menu:
     - Resources:
       - Introduction to Microbits and variables: pages/resources/intro-variables.md
+      - Pseudocode: pages/resources/pseudocode.md
+      - Flowcharts: pages/resources/flowcharts.md
       - Functions: pages/resources/functions.md
       - Event Loop: pages/resources/event-loop.md
       - Selection: pages/resources/selection-if-else-elif.md
@@ -44,3 +46,18 @@ plugins:
       # after a certain page:
       restart_increment_after:
         - pages/tasks/intro-to-microbit.md
+
+# Overrides the shared markdown_extensions to add Mermaid diagram support.
+markdown_extensions:
+  - pymdownx.highlight:
+      linenums: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.blocks.caption
+  - admonition
+  - pymdownx.details
+  - attr_list
+  - md_in_html

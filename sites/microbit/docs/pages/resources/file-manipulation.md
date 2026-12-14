@@ -18,6 +18,8 @@ There are several file modes in Python:
 
 In this course, we will focus on 'w' and 'r'.  We will simulate 'a' by making use of string manipulation.
 
+![Write mode wipes and writes; read mode copies the text into a variable](../../assets/file-manipulation/file-modes.svg)
+
 ???abstract "extra modes that we won't use - click to expand"
     - 'a': Append mode. Adds new content to the end of a file.
     - 'x': Exclusive creation mode. Creates a new file, but gives an error if the file already exists.
@@ -130,6 +132,8 @@ Now go to the file editor and create a new file called _temp.py_.  If you run th
 ## "Appending" to a file
 
 Appending means adding new content to the end of a file without deleting the existing content.  In Python, we can use mode 'a' to append to a file. However, in the online Micro:bit editor, this functionality is not available.  Instead, we can simulate appending by reading the existing content of the file into a variable, adding new text to that variable, and then writing the whole thing back to the file.
+
+![The three steps to simulate appending to a file](../../assets/file-manipulation/simulated-append.svg)
 
 ```python
 from microbit import *

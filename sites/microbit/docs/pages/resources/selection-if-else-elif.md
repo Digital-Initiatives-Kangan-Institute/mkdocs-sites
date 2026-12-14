@@ -53,6 +53,23 @@ if beep_thrice == True:
 
 - If `beep_twice` is `True`, the micro:bit will beep twice.
 - If `beep_thrice` is `True`, it will beep three times.
+
+```mermaid
+flowchart TD
+    A([Start]):::term --> B{beep_twice True?}:::dec
+    B -- Yes --> C[/Beep twice/]:::io
+    B -- No --> D{beep_thrice True?}:::dec
+    C --> D
+    D -- Yes --> E[/Beep three times/]:::io
+    D -- No --> F([End]):::term
+    E --> F
+    classDef term fill:#e8f5e9,stroke:#43a047,stroke-width:2px,color:#1b5e20
+    classDef io fill:#ede7f6,stroke:#7e56c2,stroke-width:2px,color:#4527a0
+    classDef dec fill:#fff3e0,stroke:#fb8c00,stroke-width:2px,color:#e65100
+```
+
+The two `if` statements are **separate** questions: both are always asked, one after the other.
+
 !!! note
     In this example, only the first block of code will run because `beep_twice` is `True` and `beep_thrice` is `False`.
 
@@ -142,6 +159,25 @@ else:
 - If `score` is above 70 (but not above 90), it shows "Good".
 - Otherwise, it shows "Needs improvement".
 
+```mermaid
+flowchart TD
+    A([Start]):::term --> B[Set score to 85]:::proc
+    B --> C{score > 90?}:::dec
+    C -- Yes --> D[/Display Excellent/]:::io
+    C -- No --> E{score > 70?}:::dec
+    E -- Yes --> F[/Display Good/]:::io
+    E -- No --> G[/Display Needs improvement/]:::io
+    D --> H([End]):::term
+    F --> H
+    G --> H
+    classDef term fill:#e8f5e9,stroke:#43a047,stroke-width:2px,color:#1b5e20
+    classDef proc fill:#e3f2fd,stroke:#1e88e5,stroke-width:2px,color:#0d47a1
+    classDef io fill:#ede7f6,stroke:#7e56c2,stroke-width:2px,color:#4527a0
+    classDef dec fill:#fff3e0,stroke:#fb8c00,stroke-width:2px,color:#e65100
+```
+
+The conditions are checked **in order**. As soon as one is `True`, its block runs and the rest are skipped.
+
 Let's apply `elif` to a another example:
 
 ```python
@@ -229,6 +265,20 @@ while True:
 
 - The program constantly checks button A
 - Shows different images depending on input
+
+```mermaid
+flowchart TD
+    A([Start]):::term --> B{Button A pressed?}:::dec
+    B -- Yes --> C[/Show YES/]:::io
+    B -- No --> D[/Show NO/]:::io
+    C --> E[Wait 300 ms]:::proc
+    D --> E
+    E --> B
+    classDef term fill:#e8f5e9,stroke:#43a047,stroke-width:2px,color:#1b5e20
+    classDef proc fill:#e3f2fd,stroke:#1e88e5,stroke-width:2px,color:#0d47a1
+    classDef io fill:#ede7f6,stroke:#7e56c2,stroke-width:2px,color:#4527a0
+    classDef dec fill:#fff3e0,stroke:#fb8c00,stroke-width:2px,color:#e65100
+```
 
 ***
 

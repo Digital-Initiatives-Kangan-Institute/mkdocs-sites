@@ -39,6 +39,8 @@ print(result2)  # This will print "510" because it joins the word "5" and "10""
 
 ```
 
+![Adding numbers, joining strings, and mixing the two](../../assets/datatypes/numbers-vs-strings.svg)
+
 !!! note
     A string is created by enclosing characters in quotes. It can contain letters, numbers, and symbols. Even if a string contains numbers, it is still treated as text and cannot be used for mathematical operations without conversion.
 
@@ -74,6 +76,8 @@ message = 'Hello!'
 ## Type Casting
 
 Type casting means converting a value from one data type to another. This is useful when you need to work with user input or combine numbers and strings.
+
+![int() converts a string to an integer, str() converts an integer to a string](../../assets/datatypes/type-casting.svg)
 
 - **String to Integer**
   The `input()` function always returns a string. To use the value as a number, convert it with `int()`:

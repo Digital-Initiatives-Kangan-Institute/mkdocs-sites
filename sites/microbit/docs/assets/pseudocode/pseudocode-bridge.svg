@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 170" width="820" height="170" role="img" aria-label="From a problem to pseudocode to Python to the micro:bit">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#546e7a"/>
+    </marker>
+  </defs>
+  <rect width="820" height="170" rx="14" fill="#ffffff"/>
+  <g font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <!-- Problem -->
+    <rect x="20" y="30" width="150" height="100" rx="12" fill="#eceff1" stroke="#546e7a" stroke-width="2"/>
+    <text x="95" y="68" font-size="18" font-weight="700" fill="#37474f">The problem</text>
+    <text x="95" y="96" font-size="13" fill="#37474f">"Count button</text>
+    <text x="95" y="114" font-size="13" fill="#37474f">presses"</text>
+
+    <!-- Pseudocode -->
+    <rect x="230" y="30" width="150" height="100" rx="12" fill="#ede7f6" stroke="#7e56c2" stroke-width="2"/>
+    <text x="305" y="68" font-size="18" font-weight="700" fill="#4527a0">Pseudocode</text>
+    <text x="305" y="100" font-size="14" font-family="Consolas, Menlo, monospace" fill="#4527a0">SET count TO 0</text>
+
+    <!-- Python -->
+    <rect x="440" y="30" width="150" height="100" rx="12" fill="#e3f2fd" stroke="#1e88e5" stroke-width="2"/>
+    <text x="515" y="68" font-size="18" font-weight="700" fill="#0d47a1">Python</text>
+    <text x="515" y="100" font-size="14" font-family="Consolas, Menlo, monospace" fill="#0d47a1">count = 0</text>
+
+    <!-- micro:bit -->
+    <rect x="650" y="30" width="150" height="100" rx="12" fill="#e8f5e9" stroke="#43a047" stroke-width="2"/>
+    <text x="725" y="68" font-size="18" font-weight="700" fill="#1b5e20">micro:bit</text>
+    <text x="725" y="100" font-size="13" fill="#1b5e20">Program runs</text>
+    <text x="725" y="118" font-size="13" fill="#1b5e20">on the device</text>
+
+    <!-- Arrows -->
+    <line x1="174" y1="80" x2="226" y2="80" stroke="#546e7a" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <line x1="384" y1="80" x2="436" y2="80" stroke="#546e7a" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <line x1="594" y1="80" x2="646" y2="80" stroke="#546e7a" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <text x="200" y="70" font-size="12" fill="#546e7a">plan</text>
+    <text x="410" y="70" font-size="12" fill="#546e7a">translate</text>
+    <text x="620" y="70" font-size="12" fill="#546e7a">flash</text>
+
+    <text x="410" y="158" font-size="13" fill="#546e7a">Pseudocode is the bridge between your idea and real code.</text>
+  </g>
+</svg>

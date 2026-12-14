@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 260" width="820" height="260" role="img" aria-label="The three parts of a while loop: a tracking variable, a condition and an update">
+  <rect width="820" height="260" rx="14" fill="#ffffff"/>
+  <g font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+    <!-- Code panel -->
+    <rect x="20" y="20" width="420" height="220" rx="12" fill="#fafafa" stroke="#cfd8dc" stroke-width="2"/>
+    <rect x="62" y="38" width="96" height="26" rx="5" fill="#e8f5e9" stroke="#43a047" stroke-width="1.5"/>
+    <rect x="62" y="116" width="214" height="26" rx="5" fill="#fff3e0" stroke="#fb8c00" stroke-width="1.5"/>
+    <rect x="96" y="194" width="156" height="26" rx="5" fill="#e3f2fd" stroke="#1e88e5" stroke-width="1.5"/>
+    <g font-size="14" font-family="Consolas, Menlo, monospace">
+      <g fill="#90a4ae" text-anchor="end">
+        <text x="50" y="56">1</text><text x="50" y="82">2</text><text x="50" y="108">3</text><text x="50" y="134">4</text>
+        <text x="50" y="160">5</text><text x="50" y="186">6</text><text x="50" y="212">7</text>
+      </g>
+      <g fill="#263238">
+        <text x="70" y="56">count = 0</text>
+        <text x="70" y="82">MAX_COUNT = 10</text>
+        <text x="70" y="134">while count &lt; MAX_COUNT:</text>
+        <text x="103.6" y="160">display.show(count)</text>
+        <text x="103.6" y="186">sleep(500)</text>
+        <text x="103.6" y="212">count = count + 1</text>
+      </g>
+    </g>
+
+    <!-- Connectors -->
+    <g stroke="#90a4ae" stroke-width="1.5" stroke-dasharray="5 4">
+      <line x1="160" y1="51" x2="476" y2="55"/>
+      <line x1="278" y1="129" x2="476" y2="131"/>
+      <line x1="254" y1="207" x2="476" y2="207"/>
+    </g>
+
+    <!-- Cards -->
+    <rect x="480" y="24" width="320" height="62" rx="10" fill="#e8f5e9" stroke="#43a047" stroke-width="2"/>
+    <text x="498" y="50" font-size="16" font-weight="700" fill="#1b5e20">1  Tracking variable</text>
+    <text x="498" y="72" font-size="13" fill="#455a64">Sets the starting value</text>
+    <rect x="480" y="100" width="320" height="62" rx="10" fill="#fff3e0" stroke="#fb8c00" stroke-width="2"/>
+    <text x="498" y="126" font-size="16" font-weight="700" fill="#e65100">2  Condition</text>
+    <text x="498" y="148" font-size="13" fill="#455a64">Checked before every repeat; False ends the loop</text>
+    <rect x="480" y="176" width="320" height="62" rx="10" fill="#e3f2fd" stroke="#1e88e5" stroke-width="2"/>
+    <text x="498" y="202" font-size="16" font-weight="700" fill="#0d47a1">3  Update</text>
+    <text x="498" y="224" font-size="13" fill="#455a64">Changes the variable so the loop can end</text>
+  </g>
+</svg>

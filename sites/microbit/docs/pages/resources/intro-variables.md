@@ -95,6 +95,8 @@ display.scroll(length_3)
 
 In the above we now have three variables. `length_1` and `length_2` are set to `12` and `3` respectively. `length_3` is the sum of `length_1` and `length_2`.
 
+![Variables as named boxes holding values](../../assets/variables/variable-boxes.svg)
+
 *Based on line 6, what number will the micro:bit display?*
 
 Variables can be called multiple times:

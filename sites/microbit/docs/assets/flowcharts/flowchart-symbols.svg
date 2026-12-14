@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 360" width="820" height="360" role="img" aria-label="The six main flowchart symbols">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#546e7a"/>
+    </marker>
+  </defs>
+  <rect width="820" height="360" rx="14" fill="#ffffff"/>
+  <g font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <!-- Cell dividers -->
+    <line x1="283" y1="20" x2="283" y2="340" stroke="#eceff1" stroke-width="2"/>
+    <line x1="546" y1="20" x2="546" y2="340" stroke="#eceff1" stroke-width="2"/>
+    <line x1="20" y1="180" x2="800" y2="180" stroke="#eceff1" stroke-width="2"/>
+
+    <!-- 1. Terminator -->
+    <rect x="86" y="28" width="130" height="46" rx="23" fill="#e8f5e9" stroke="#43a047" stroke-width="2.5"/>
+    <text x="151" y="57" font-size="15" font-weight="600" fill="#1b5e20">Start</text>
+    <text x="151" y="106" font-size="16" font-weight="700" fill="#1b5e20">Start / End</text>
+    <text x="151" y="128" font-size="13" fill="#455a64">Where the program begins</text>
+    <text x="151" y="146" font-size="13" fill="#455a64">and finishes</text>
+    <text x="151" y="168" font-size="12" font-family="Consolas, Menlo, monospace" font-weight="700" fill="#43a047">BEGIN  END</text>
+
+    <!-- 2. Process -->
+    <rect x="349" y="28" width="130" height="46" rx="4" fill="#e3f2fd" stroke="#1e88e5" stroke-width="2.5"/>
+    <text x="414" y="57" font-size="15" font-weight="600" fill="#0d47a1">Add 1 to count</text>
+    <text x="414" y="106" font-size="16" font-weight="700" fill="#0d47a1">Process</text>
+    <text x="414" y="128" font-size="13" fill="#455a64">An action, calculation</text>
+    <text x="414" y="146" font-size="13" fill="#455a64">or change to a variable</text>
+    <text x="414" y="168" font-size="12" font-family="Consolas, Menlo, monospace" font-weight="700" fill="#1e88e5">SET  INCREMENT  WAIT</text>
+
+    <!-- 3. Input / Output -->
+    <path d="M630,28 H756 L732,74 H606 Z" fill="#ede7f6" stroke="#7e56c2" stroke-width="2.5" stroke-linejoin="round"/>
+    <text x="681" y="57" font-size="15" font-weight="600" fill="#4527a0">Show count</text>
+    <text x="681" y="106" font-size="16" font-weight="700" fill="#4527a0">Input / Output</text>
+    <text x="681" y="128" font-size="13" fill="#455a64">Data coming in (buttons,</text>
+    <text x="681" y="146" font-size="13" fill="#455a64">sensors) or going out</text>
+    <text x="681" y="168" font-size="12" font-family="Consolas, Menlo, monospace" font-weight="700" fill="#7e56c2">GET  DISPLAY  PRINT</text>
+
+    <!-- 4. Decision -->
+    <path d="M151,190 L221,222 L151,254 L81,222 Z" fill="#fff3e0" stroke="#fb8c00" stroke-width="2.5" stroke-linejoin="round"/>
+    <text x="151" y="227" font-size="14" font-weight="600" fill="#e65100">temp &gt; 25?</text>
+    <text x="151" y="282" font-size="16" font-weight="700" fill="#e65100">Decision</text>
+    <text x="151" y="304" font-size="13" fill="#455a64">A Yes/No question with</text>
+    <text x="151" y="322" font-size="13" fill="#455a64">two labelled exits</text>
+    <text x="151" y="342" font-size="12" font-family="Consolas, Menlo, monospace" font-weight="700" fill="#fb8c00">IF  WHILE  UNTIL</text>
+
+    <!-- 5. Subroutine -->
+    <rect x="349" y="199" width="130" height="46" rx="4" fill="#e0f2f1" stroke="#009688" stroke-width="2.5"/>
+    <line x1="361" y1="199" x2="361" y2="245" stroke="#009688" stroke-width="2.5"/>
+    <line x1="467" y1="199" x2="467" y2="245" stroke="#009688" stroke-width="2.5"/>
+    <text x="414" y="228" font-size="15" font-weight="600" fill="#004d40">show_name</text>
+    <text x="414" y="282" font-size="16" font-weight="700" fill="#004d40">Function call</text>
+    <text x="414" y="304" font-size="13" fill="#455a64">Runs a function that has</text>
+    <text x="414" y="322" font-size="13" fill="#455a64">its own flowchart</text>
+    <text x="414" y="342" font-size="12" font-family="Consolas, Menlo, monospace" font-weight="700" fill="#009688">CALL</text>
+
+    <!-- 6. Flow line -->
+    <line x1="621" y1="222" x2="741" y2="222" stroke="#546e7a" stroke-width="3" marker-end="url(#arrow)"/>
+    <text x="681" y="282" font-size="16" font-weight="700" fill="#37474f">Flow line</text>
+    <text x="681" y="304" font-size="13" fill="#455a64">Shows the order the</text>
+    <text x="681" y="322" font-size="13" fill="#455a64">steps happen in</text>
+    <text x="681" y="342" font-size="12" font-family="Consolas, Menlo, monospace" font-weight="700" fill="#546e7a">(top to bottom)</text>
+  </g>
+</svg>

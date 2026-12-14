@@ -36,6 +36,20 @@ while True:
 * Clears the screen
 * Repeats forever
 
+```mermaid
+flowchart TD
+    A([Start]):::term --> B[/Show heart/]:::io
+    B --> C[Wait 500 ms]:::proc
+    C --> D[/Clear display/]:::io
+    D --> E[Wait 500 ms]:::proc
+    E --> B
+    classDef term fill:#e8f5e9,stroke:#43a047,stroke-width:2px,color:#1b5e20
+    classDef proc fill:#e3f2fd,stroke:#1e88e5,stroke-width:2px,color:#0d47a1
+    classDef io fill:#ede7f6,stroke:#7e56c2,stroke-width:2px,color:#4527a0
+```
+
+The arrow goes back up to the top and there is no **End**: the loop never finishes.
+
 ***
 
 ## How the Loop Works
@@ -91,6 +105,19 @@ display.show(Image.SAD)
 * `HAPPY` repeats forever
 * `SAD` never runs
 
+```mermaid
+flowchart TD
+    A([Start]):::term --> B[/Show HAPPY/]:::io
+    B --> B
+    B -. never reached .-> C[Wait 1 second]:::never
+    C -.-> D[/Show SAD/]:::never
+    classDef term fill:#e8f5e9,stroke:#43a047,stroke-width:2px,color:#1b5e20
+    classDef io fill:#ede7f6,stroke:#7e56c2,stroke-width:2px,color:#4527a0
+    classDef never fill:#ffebee,stroke:#e53935,stroke-width:2px,color:#b71c1c,stroke-dasharray:5 4
+```
+
+The loop arrow goes straight back to `HAPPY`, so the program never gets past the loop to the un-indented lines.
+
 ***
 
 ## Fix the Indentation
@@ -127,6 +154,20 @@ while True:
 !!! note
     In the above code, the loop will stop after counting to 10 because of the `break` statement.
 
+```mermaid
+flowchart TD
+    A([Start]):::term --> B[Set count to 0]:::proc
+    B --> C[Add 1 to count]:::proc
+    C --> D{count < 10?}:::dec
+    D -- Yes --> E[/Print count/]:::io
+    E --> C
+    D -- No --> F([break: leave loop]):::term
+    classDef term fill:#e8f5e9,stroke:#43a047,stroke-width:2px,color:#1b5e20
+    classDef proc fill:#e3f2fd,stroke:#1e88e5,stroke-width:2px,color:#0d47a1
+    classDef io fill:#ede7f6,stroke:#7e56c2,stroke-width:2px,color:#4527a0
+    classDef dec fill:#fff3e0,stroke:#fb8c00,stroke-width:2px,color:#e65100
+```
+
 ***
 
 ## Combining Loops and Functions
@@ -152,6 +193,17 @@ while True:
 
 * The loop runs forever
 * When button A is pressed → function runs
+
+```mermaid
+flowchart TD
+    A([Start]):::term --> B{Button A pressed?}:::dec
+    B -- Yes --> C[[flash 3]]:::sub
+    C --> B
+    B -- No --> B
+    classDef term fill:#e8f5e9,stroke:#43a047,stroke-width:2px,color:#1b5e20
+    classDef dec fill:#fff3e0,stroke:#fb8c00,stroke-width:2px,color:#e65100
+    classDef sub fill:#e0f2f1,stroke:#009688,stroke-width:2px,color:#004d40
+```
 
 ***
 

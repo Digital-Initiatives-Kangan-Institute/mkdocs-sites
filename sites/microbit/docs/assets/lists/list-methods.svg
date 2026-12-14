@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 360" width="820" height="360" role="img" aria-label="How append, insert, remove and pop change a list, one step at a time">
+  <rect width="820" height="360" rx="14" fill="#ffffff"/>
+  <g font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+    <text x="328" y="22" font-size="11" fill="#90a4ae" text-anchor="middle">[0]</text>
+    <text x="390" y="22" font-size="11" fill="#90a4ae" text-anchor="middle">[1]</text>
+    <text x="452" y="22" font-size="11" fill="#90a4ae" text-anchor="middle">[2]</text>
+    <text x="514" y="22" font-size="11" fill="#90a4ae" text-anchor="middle">[3]</text>
+    <text x="576" y="22" font-size="11" fill="#90a4ae" text-anchor="middle">[4]</text>
+    <text x="40" y="56" font-size="15" font-weight="700" font-family="Consolas, Menlo, monospace" fill="#0d47a1">numbers = [10, 20, 30]</text>
+    <rect x="300" y="30" width="56" height="40" rx="8" fill="#ede7f6" stroke="#7e56c2" stroke-width="2"/>
+    <text x="328" y="57" font-size="18" font-weight="700" fill="#4527a0" text-anchor="middle">10</text>
+    <rect x="362" y="30" width="56" height="40" rx="8" fill="#ede7f6" stroke="#7e56c2" stroke-width="2"/>
+    <text x="390" y="57" font-size="18" font-weight="700" fill="#4527a0" text-anchor="middle">20</text>
+    <rect x="424" y="30" width="56" height="40" rx="8" fill="#ede7f6" stroke="#7e56c2" stroke-width="2"/>
+    <text x="452" y="57" font-size="18" font-weight="700" fill="#4527a0" text-anchor="middle">30</text>
+    <text x="630" y="56" font-size="13" fill="#546e7a">starting list</text>
+    <text x="40" y="116" font-size="15" font-weight="700" font-family="Consolas, Menlo, monospace" fill="#0d47a1">numbers.append(40)</text>
+    <rect x="300" y="90" width="56" height="40" rx="8" fill="#ede7f6" stroke="#7e56c2" stroke-width="2"/>
+    <text x="328" y="117" font-size="18" font-weight="700" fill="#4527a0" text-anchor="middle">10</text>
+    <rect x="362" y="90" width="56" height="40" rx="8" fill="#ede7f6" stroke="#7e56c2" stroke-width="2"/>
+    <text x="390" y="117" font-size="18" font-weight="700" fill="#4527a0" text-anchor="middle">20</text>
+    <rect x="424" y="90" width="56" height="40" rx="8" fill="#ede7f6" stroke="#7e56c2" stroke-width="2"/>
+    <text x="452" y="117" font-size="18" font-weight="700" fill="#4527a0" text-anchor="middle">30</text>
+    <rect x="486" y="90" width="56" height="40" rx="8" fill="#e8f5e9" stroke="#43a047" stroke-width="2"/>
+    <text x="514" y="117" font-size="18" font-weight="700" fill="#1b5e20" text-anchor="middle">40</text>
+    <text x="630" y="116" font-size="13" fill="#1b5e20">adds to the end</text>
+    <text x="40" y="176" font-size="15" font-weight="700" font-family="Consolas, Menlo, monospace" fill="#0d47a1">numbers.insert(1, 15)</text>
+    <rect x="300" y="150" width="56" height="40" rx="8" fill="#ede7f6" stroke="#7e56c2" stroke-width="2"/>
+    <text x="328" y="177" font-size="18" font-weight="700" fill="#4527a0" text-anchor="middle">10</text>
+    <rect x="362" y="150" width="56" height="40" rx="8" fill="#e8f5e9" stroke="#43a047" stroke-width="2"/>
+    <text x="390" y="177" font-size="18" font-weight="700" fill="#1b5e20" text-anchor="middle">15</text>
+    <rect x="424" y="150" width="56" height="40" rx="8" fill="#ede7f6" stroke="#7e56c2" stroke-width="2"/>
+    <text x="452" y="177" font-size="18" font-weight="700" fill="#4527a0" text-anchor="middle">20</text>
+    <rect x="486" y="150" width="56" height="40" rx="8" fill="#ede7f6" stroke="#7e56c2" stroke-width="2"/>
+    <text x="514" y="177" font-size="18" font-weight="700" fill="#4527a0" text-anchor="middle">30</text>
+    <rect x="548" y="150" width="56" height="40" rx="8" fill="#ede7f6" stroke="#7e56c2" stroke-width="2"/>
+    <text x="576" y="177" font-size="18" font-weight="700" fill="#4527a0" text-anchor="middle">40</text>
+    <text x="630" y="176" font-size="13" fill="#1b5e20">adds at index 1</text>
+    <text x="40" y="236" font-size="15" font-weight="700" font-family="Consolas, Menlo, monospace" fill="#0d47a1">numbers.remove(30)</text>
+    <rect x="300" y="210" width="56" height="40" rx="8" fill="#ede7f6" stroke="#7e56c2" stroke-width="2"/>
+    <text x="328" y="237" font-size="18" font-weight="700" fill="#4527a0" text-anchor="middle">10</text>
+    <rect x="362" y="210" width="56" height="40" rx="8" fill="#ede7f6" stroke="#7e56c2" stroke-width="2"/>
+    <text x="390" y="237" font-size="18" font-weight="700" fill="#4527a0" text-anchor="middle">15</text>
+    <rect x="424" y="210" width="56" height="40" rx="8" fill="#ede7f6" stroke="#7e56c2" stroke-width="2"/>
+    <text x="452" y="237" font-size="18" font-weight="700" fill="#4527a0" text-anchor="middle">20</text>
+    <rect x="486" y="210" width="56" height="40" rx="8" fill="#ede7f6" stroke="#7e56c2" stroke-width="2"/>
+    <text x="514" y="237" font-size="18" font-weight="700" fill="#4527a0" text-anchor="middle">40</text>
+    <text x="630" y="236" font-size="13" fill="#b71c1c">removes the first 30</text>
+    <text x="40" y="296" font-size="15" font-weight="700" font-family="Consolas, Menlo, monospace" fill="#0d47a1">numbers.pop()</text>
+    <rect x="300" y="270" width="56" height="40" rx="8" fill="#ede7f6" stroke="#7e56c2" stroke-width="2"/>
+    <text x="328" y="297" font-size="18" font-weight="700" fill="#4527a0" text-anchor="middle">10</text>
+    <rect x="362" y="270" width="56" height="40" rx="8" fill="#ede7f6" stroke="#7e56c2" stroke-width="2"/>
+    <text x="390" y="297" font-size="18" font-weight="700" fill="#4527a0" text-anchor="middle">15</text>
+    <rect x="424" y="270" width="56" height="40" rx="8" fill="#ede7f6" stroke="#7e56c2" stroke-width="2"/>
+    <text x="452" y="297" font-size="18" font-weight="700" fill="#4527a0" text-anchor="middle">20</text>
+    <text x="630" y="296" font-size="13" fill="#b71c1c">removes the last item</text>
+    <text x="630" y="314" font-size="13" fill="#455a64">and gives back 40</text>
+    <text x="410" y="346" font-size="13" fill="#546e7a" text-anchor="middle">Each line changes the list from the line above. The list grows and shrinks as needed.</text>
+  </g>
+</svg>

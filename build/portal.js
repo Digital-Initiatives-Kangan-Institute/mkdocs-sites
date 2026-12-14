@@ -153,6 +153,13 @@ window.TOOLS_DATA = {
             "title": "Circuit Studio",
             "description": "Design, wire, inspect, and save electronic schematics in your browser.",
             "external": true
+        },
+        {
+            "href": "https://arduino-foundations.pages.dev/",
+            "img": "./_assets/tools/arduino-foundations.svg",
+            "title": "Arduino Foundations",
+            "description": "Learn to program microcontrollers with Arduino, from your first sketch to buttons, resistors, LEDs, and sensors.",
+            "external": true
         }
     ]
 };
